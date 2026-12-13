@@ -4,6 +4,14 @@ A 1970s shortwave receiver with analogue tuning, a station guide, presets, recep
 
 **Live demo:** https://ayo-2010.github.io/shortwave/
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Tune across 530–1600 kHz with the dial, arrow keys or the station guide
